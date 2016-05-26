@@ -2,7 +2,6 @@
 
 1. <a href="#what">What is dotEd ?</a>
 1. <a href="#organisation">Project packages organization</a>
-1. <a href="#extension">How to handle a new DOT attribute (tutorial extension) ?</a>
 
 
 <a name="what" />
@@ -28,7 +27,3 @@ The packages are organized as follows :
 * **observer**
 * **utils**
 * **view**
-
-
-<a name="extension" />
-## How to handle a new DOT attribute (tutorial extension) ?
