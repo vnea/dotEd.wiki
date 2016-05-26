@@ -21,7 +21,7 @@ As we want to add the DOT color attribute for nodes, we must check there is lett
 <a href="#second" />
 ## Second step : identify allowed values
 To check which values are allowed, we must read the description of each type (**Type** field) of the DOT attribute.
-color attribute can have two types: color and colorList. As colorList depends to other attributes, we process it and we will only focus on the color type. To get its description, just click on the [color](www.graphviz.org/doc/info/attrs.html#k:color) link.
+color attribute can have two types: color and colorList. As colorList depends to other attributes, we process it and we will only focus on the color type. To get its description, just click on the [color](http://www.graphviz.org/doc/info/attrs.html#k:color) link.
 
 <a href="#third" />
 ## Third step : implementation (code)
