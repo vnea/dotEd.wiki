@@ -7,6 +7,9 @@
 
 <a name="what" />
 ## What Is dotEd ?
+dotEd is graphic editor for DOT graphs developed in Python using PyQt graphic library.
+Its main purpose is to handle and edit DOT graphs graphically and verbatim.
+![https://cloud.githubusercontent.com/assets/10775422/15578480/e60c90e8-2360-11e6-8176-e2986236da22.png](Example)
 
 <a name="organisation" />
 ## Project Organization
