@@ -4,7 +4,7 @@ We will take the DOT color attribute for nodes.
 1. <a href="#one">Step 1: choose the DOT attribute</a>
 1. <a href="#two">Step 2 : identify allowed values</a>
 1. <a href="#three">Step 3 : implementation (code)</a>
-1. <a href="#four">Result</a>
+1. <a href="#result">Result</a>
 
 <a name="one" />
 ## Step 1 : choose the DOT attribute
@@ -44,10 +44,12 @@ We need to know this to check if the user will enter a valid color or not (in th
   * add the editColor(...) method which will update the color from an external update. It will use the getColor(colorAttr) to get the color.
   * override the edit(...) method to add editColor(...).
 
-<a name="one" />
+<a name="result" />
 ## Result
-![result_color_1](https://cloud.githubusercontent.com/assets/10775422/15581102/57941132-236b-11e6-8d02-8c9f2217e1e8.png)
+![Edit color](https://cloud.githubusercontent.com/assets/10775422/15581102/57941132-236b-11e6-8d02-8c9f2217e1e8.png)
 
-![result_color_2](https://cloud.githubusercontent.com/assets/10775422/15581103/57b7255a-236b-11e6-900b-c6e582723ed6.png)
+![Color selection](https://cloud.githubusercontent.com/assets/10775422/15581103/57b7255a-236b-11e6-900b-c6e582723ed6.png)
 
-![result_color_three](https://cloud.githubusercontent.com/assets/10775422/15581101/579084fe-236b-11e6-8070-025d732bb0d6.png)
+![Color validation](https://cloud.githubusercontent.com/assets/10775422/15581101/579084fe-236b-11e6-8070-025d732bb0d6.png)
+
+![Check color attribute](https://cloud.githubusercontent.com/assets/10775422/15581240/cc0da88e-236b-11e6-90a3-821e4c437113.png)
