@@ -13,7 +13,7 @@ Its main purpose is to handle and edit DOT graphs graphically and verbatim.
 
 A software named Graphviz already exists but it only generates an image, it does not allow to handle graphs graphically.
 
-More information about DOT and GraphViz :
+More information about DOT language and GraphViz :
 * [DOT](https://en.wikipedia.org/wiki/DOT_%28graph_description_language%29)
 * [Graphviz](http://www.graphviz.org/)
 
