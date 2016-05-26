@@ -31,7 +31,10 @@ We need to know this to check if the user will enter a valid color or not (in th
 <a name="three" />
 ## Step 3: implementation (code)
 1. Add color enumeration in NodeDotAttrs class
-1. Create a new NodeDotAttrs class and add the following methods :
-* formatColor(color) : format a color to be in a valid pattern.
-* getColor(colorAttr) : get the QColor (PyQt class) of the color attribute.
-* isColorValid(colorAttr) (colorAttr) : check if the color is valid (in the text editor). To write the code of thie function, you have to use what we find in [Step 2](#two)
+2. Create a new NodeDotAttrs class and add the following methods :
+  * formatColor(color) : format a color to be in a valid pattern.
+  * getColor(colorAttr) : get the QColor (PyQt class) of the color attribute.
+  * isColorValid(colorAttr) (colorAttr) : check if the color is valid (in the text editor). To write the code of thie function, you have to use what we find in [Step 2](#two)
+
+3. 
+
