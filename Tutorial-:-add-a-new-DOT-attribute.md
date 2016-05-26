@@ -46,14 +46,14 @@ We need to know this to check if the user will enter a valid color or not (in th
 
 <a name="result" />
 ## Result
-Edit color (new GraphicsNode constructor) : 
+* Edit color (new GraphicsNode constructor) : 
 ![Edit color](https://cloud.githubusercontent.com/assets/10775422/15581102/57941132-236b-11e6-8d02-8c9f2217e1e8.png)
 
-Color selection (call of onEditColor(...)) : 
+* Color selection (call of onEditColor(...)) : 
 ![Color selection](https://cloud.githubusercontent.com/assets/10775422/15581103/57b7255a-236b-11e6-900b-c6e582723ed6.png)
 
-Color validation (enf of onEditColor(...)) : 
+* Color validation (enf of onEditColor(...)) : 
 ![Color validation](https://cloud.githubusercontent.com/assets/10775422/15581101/579084fe-236b-11e6-8070-025d732bb0d6.png)
 
-Check color attribute if modify from text (call of checkNodeAttrsForm(...)) :
+* Check color attribute if modify from text editor (call of checkNodeAttrsForm(...)) :
 ![Check color attribute](https://cloud.githubusercontent.com/assets/10775422/15581240/cc0da88e-236b-11e6-90a3-821e4c437113.png)
