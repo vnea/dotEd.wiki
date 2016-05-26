@@ -6,7 +6,7 @@
 
 
 <a name="what" />
-## What Is Hystrix?
+## What Is dotEd ?
 
 <a name="organisation" />
 ## Project Organization
