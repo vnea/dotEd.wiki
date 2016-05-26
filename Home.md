@@ -2,6 +2,7 @@
 
 1. <a href="#what">What is dotEd ?</a>
 1. <a href="#organisation">Project packages organization</a>
+1. <a href="#more">More information</a>
 
 
 <a name="what" />
@@ -28,3 +29,7 @@ The packages are organized as follows :
 * **observer**
 * **utils**
 * **view**
+
+<a name="more" />
+## More information
+This project was a first year of a master's degree project (January 2016 - May 2016) developed by [Morvan Lassauzay](https://github.com/MorvanL) and [myself](https://github.com/vnea/) (Victor Nea).
